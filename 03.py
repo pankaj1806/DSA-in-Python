@@ -1,8 +1,8 @@
 # Linked Lists in Python
 class Node:
-    def __init__(self,info,next=None):       #constructor function with parameter
+    def __init__(self,info):       #constructor function with parameter
         self.data = info
-        self.next = next
+        self.next = None
         
 class SinglyLinkedList:           
     def __init__(self,head=None):
